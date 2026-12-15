@@ -1,4 +1,7 @@
-**Case Study: Healthcare Patient Tracking Analysis using Power BI**
+## Case Study: Healthcare Patient Tracking Analysis using Power BI
+## Name: Sowmiya R
+## Reg No: 212225040420
+
 **Aim**
 
 To analyze a healthcare patient tracking dataset using Power BI, perform data preparation and exploratory analysis, create suitable calculations and visualizations, and develop an interactive dashboard to support patient monitoring and operational decision-making.
